@@ -1,0 +1,457 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Technology Hub | Learn Coding</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="logo">
+        TECH<span>HUB.</span>
+    </div>
+
+    <nav class="navbar">
+
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+
+        <div class="dropdown">
+            <a href="#courses">COURSES ▼</a>
+
+            <div class="dropdown-menu">
+                <a href="#html">HTML</a>
+                <a href="#css">CSS</a>
+                <a href="#javascript">JavaScript</a>
+                <a href="#sql">SQL</a>
+            </div>
+        </div>
+
+        <a href="#quiz">QUIZ</a>
+        <a href="#contact">CONTACT</a>
+
+    </nav>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>
+            Learn Technology
+            <span>Build Your Future</span>
+        </h1>
+
+        <p>
+            Learn HTML, CSS, JavaScript and SQL
+            with easy practical tutorials.
+        </p>
+
+        <a href="#courses" class="main-btn">
+            Explore Courses
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+        <h1>&lt;/&gt;</h1>
+        <p>CODE • LEARN • CREATE</p>
+    </div>
+
+</section>
+
+
+<!-- COURSE SECTION -->
+
+<section class="courses" id="courses">
+
+    <h2>Our Popular Courses</h2>
+
+    <p>Choose Your Favourite Course</p>
+
+    <!-- SEARCH BOX -->
+
+    <input
+        type="text"
+        id="courseSearch"
+        placeholder="Search HTML, CSS, JavaScript, SQL..."
+    >
+
+    <p id="noResult" style="display:none;">
+        No Course Found!
+    </p>
+
+
+    <!-- COURSE CARDS -->
+
+    <div class="course-container">
+
+        <div class="card" id="html">
+
+            <div class="course-icon html-icon">5</div>
+
+            <h3>HTML</h3>
+
+            <p>Learn HTML from Basic to Advanced.</p>
+
+            <a href="#contact" class="course-btn">
+                Start Learning
+            </a>
+
+        </div>
+
+
+        <div class="card" id="css">
+
+            <div class="course-icon css-icon">3</div>
+
+            <h3>CSS</h3>
+
+            <p>Learn CSS Styling and Web Design.</p>
+
+            <a href="#contact" class="course-btn">
+                Start Learning
+            </a>
+
+        </div>
+
+
+        <div class="card" id="javascript">
+
+            <div class="course-icon js-icon">JS</div>
+
+            <h3>JavaScript</h3>
+
+            <p>Learn JavaScript Programming.</p>
+
+            <a href="#contact" class="course-btn">
+                Start Learning
+            </a>
+
+        </div>
+
+
+        <div class="card" id="sql">
+
+            <div class="course-icon sql-icon">DB</div>
+
+            <h3>SQL</h3>
+
+            <p>Learn Database Management.</p>
+
+            <a href="#contact" class="course-btn">
+                Start Learning
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section class="about" id="about">
+
+    <h2>About Technology Hub</h2>
+
+    <p>
+        Welcome to Technology Hub.
+
+        Our mission is to provide easy and practical
+        technology education for everyone.
+
+        Learn Coding, Build Projects and Improve Your Skills.
+    </p>
+
+</section>
+
+
+<!-- QUIZ SECTION -->
+
+<section class="quiz" id="quiz">
+
+    <h2>Test Your HTML Knowledge</h2>
+
+    <div class="quiz-box">
+
+        <h3>Question 1:</h3>
+
+        <p>Which tag is used to create a paragraph?</p>
+
+        <label>
+            <input type="radio" name="answer" value="wrong">
+            &lt;h1&gt;
+        </label>
+
+        <label>
+            <input type="radio" name="answer" value="correct">
+            &lt;p&gt;
+        </label>
+
+        <label>
+            <input type="radio" name="answer" value="wrong">
+            &lt;div&gt;
+        </label>
+
+        <button onclick="checkAnswer()">
+            Submit Answer
+        </button>
+
+        <p id="quizResult"></p>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Have any questions? Send us a message.</p>
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            id="userName"
+            placeholder="Enter Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            id="userEmail"
+            placeholder="Enter Your Email"
+            required
+        >
+
+        <textarea
+            id="userMessage"
+            placeholder="Write Your Message"
+            required
+        ></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+    <p id="formResult"></p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <h2>TECH<span>HUB.</span></h2>
+
+    <p>Learn Today. Build Tomorrow.</p>
+
+    <p>
+        © 2026 Technology Hub |
+        Created by sameer raja 
+    </p>
+
+<!-- STUDENT DASHBOARD -->
+<section class="section" id="dashboard">
+    <h2>Student Dashboard</h2>
+
+    <div class="dashboard-container">
+        <div class="dashboard-card">
+            <h3>04</h3>
+            <p>Total Courses</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3 id="completedCount">00</h3>
+            <p>Completed Courses</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3 id="progressPercent">0%</h3>
+            <p>Learning Progress</p>
+        </div>
+    </div>
+
+    <h3>My Learning Progress</h3>
+    <div class="progress-bg">
+        <div id="progressBar"></div>
+    </div>
+
+    <button class="btn" onclick="completeCourse()">
+        Complete One Course
+    </button>
+</section>
+
+<!-- LOGIN / REGISTER -->
+<section class="section" id="account">
+    <h2>Student Account</h2>
+
+    <div class="account-box">
+        <input type="text" id="studentName" placeholder="Enter Your Name">
+        <input type="email" id="studentEmail" placeholder="Enter Your Email">
+        <button class="btn" onclick="registerStudent()">Register</button>
+        <p id="accountResult"></p>
+    </div>
+</section>
+
+<!-- CERTIFICATE -->
+<section class="section" id="certificate">
+    <h2>My Certificate</h2>
+
+    <div class="certificate">
+        <h1>🏆 CERTIFICATE</h1>
+        <h2>OF ACHIEVEMENT</h2>
+        <p>This certificate is presented to</p>
+        <h2 id="certificateName">Student Name</h2>
+        <p>For learning and practicing Technology Hub courses.</p>
+        <h3>TECHNOLOGY HUB</h3>
+        <p>Created by sameer raja </p>
+    </div>
+
+    <button class="btn" onclick="printCertificate()">
+        Print Certificate
+    </button>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <details>
+        <summary>What is Technology Hub?</summary>
+        <p>Technology Hub is a platform for learning coding.</p>
+    </details>
+
+    <details>
+        <summary>Can beginners learn HTML?</summary>
+        <p style="color: black;">Yes! Beginners can start with HTML basics.</p>
+    </details>
+
+    <details>
+        <summary>Is coding difficult?</summary>
+        <p>With regular practice, coding becomes easier.</p>
+    </details>
+
+    <details>
+        <summary>Which language should I learn first?</summary>
+        <p>Start with HTML, then CSS and JavaScript.</p>
+    </details>
+</section>
+
+<!-- BACK TO TOP -->
+<button id="topButton" onclick="goToTop()">↑</button>
+
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// COURSE SEARCH
+
+const search = document.getElementById("courseSearch");
+
+search.addEventListener("input", function() {
+
+    let value = search.value.toLowerCase();
+
+    let cards = document.querySelectorAll(".card");
+
+    let found = 0;
+
+    cards.forEach(function(card) {
+
+        let text = card.innerText.toLowerCase();
+
+        if (text.includes(value)) {
+
+            card.style.display = "block";
+            found++;
+
+        } else {
+
+            card.style.display = "none";
+
+        }
+
+    });
+
+    document.getElementById("noResult").style.display =
+        found === 0 ? "block" : "none";
+
+});
+
+
+// QUIZ FUNCTION
+
+function checkAnswer() {
+
+    let answer = document.querySelector(
+        'input[name="answer"]:checked'
+    );
+
+    let result = document.getElementById("quizResult");
+
+    if (!answer) {
+
+        result.innerText = "Please select an answer!";
+
+    } else if (answer.value === "correct") {
+
+        result.innerText = "Correct Answer! Well Done!";
+
+    } else {
+
+        result.innerText = "Wrong Answer! Try Again.";
+
+    }
+
+}
+
+
+// CONTACT FORM DEMO
+
+document.getElementById("contactForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("userName").value;
+
+    document.getElementById("formResult").innerText =
+        "Thank you " + name + "! Your form is ready.";
+
+    this.reset();
+
+});
+
+
+</script>
+
+</body>
+</html>
